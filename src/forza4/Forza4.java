@@ -32,6 +32,8 @@ public class Forza4 {
     /** Quante colonne ha la griglia. */
     public static final int COLONNE = 7;
 
+    public Disco turno = Disco.ROSSO;
+
     // TODO: i campi
 
     /**
@@ -47,7 +49,7 @@ public class Forza4 {
      * ensures: ROSSO o GIALLO; a partita finita null, perché non deve giocare nessuno.
      */
     public Disco getTurno() {
-        return null; // TODO
+        return turno; // TODO
     }
 
     /**
